@@ -1,0 +1,13 @@
+[Unit]
+Description=KOTH HTTP Responder
+After=network.target
+
+[Service]
+User=root
+Group=root
+WorkingDirectory=/koth-server/
+ExecStart=/usr/bin/python3 /koth-server/server.py
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
